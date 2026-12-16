@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build-app-macos:
     name: Build Mac app (Debug)
-    runs-on: macos-15
+    runs-on: macos-15-w14
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +61,7 @@ jobs:
 
   build-app-ios:
     name: Build iOS app (Debug)
-    runs-on: macos-15
+    runs-on: macos-15-w14
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
